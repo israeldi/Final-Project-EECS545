@@ -7,4 +7,12 @@ These archived Team KIWY files accompany the University of Michigan EECS 545 stu
 - [LSTM experiments](https://github.com/israeldi/Final-Project-EECS545/blob/2644171329b5d9f1af58c7a4e4c37fd2291743cb/Code/545%20Project%20LSTM/LSTM.ipynb) record the recurrent-model work discussed separately in the report.
 - [Backtest script](https://github.com/israeldi/Final-Project-EECS545/blob/2644171329b5d9f1af58c7a4e4c37fd2291743cb/Code/algo_code.py) contains the historical Quantopian integration. The two screening and classification notebooks expect the historical `SP500_constitutes_modified.csv` input when executed.
 
+## Load the archived notebook input
+
+The [original archived CSV](https://github.com/israeldi/Final-Project-EECS545/blob/2644171329b5d9f1af58c7a4e4c37fd2291743cb/Code/545%20Project%20LSTM/SP500_constitutes_modified.csv) is in `Code/545 Project LSTM/`. From `Code/` in a local checkout, copy it beside the notebooks, then open the notebooks with `Code/` as the working directory.
+
+```sh
+cp -n "545 Project LSTM/SP500_constitutes_modified.csv" ./SP500_constitutes_modified.csv
+```
+
 The pinned notebooks let you inspect the archived analysis and saved outputs in GitHub. [Original report (PDF)](https://israeldi.github.io/coursework/EECS545/545_Final_Project.pdf)
