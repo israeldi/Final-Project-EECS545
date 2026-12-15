@@ -15,4 +15,6 @@ This Fall 2019 University of Michigan project compared methods for selecting sto
 
 ## Related Python practice
 
+[Check which rows can train a time-series model](https://github.com/israeldi/israeldi/tree/main/time-series-label-gap) with a fictional example that shows how a label’s availability affects a chronological split.
+
 [Compare realized volatility across sampling intervals](https://gist.github.com/israeldi/1a57e70e4f755532620b3f61cd9182d5) with a short Python example using two fictional price paths. [Subscribe to free Python and R lessons](https://israeldi.github.io/portfolio-release-feed/learning.xml) in a feed reader.
